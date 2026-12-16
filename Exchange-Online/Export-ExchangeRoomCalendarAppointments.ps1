@@ -25,10 +25,10 @@ The timezone used for the Microsoft Graph calendar view.
 The default is UTC.
 
 .EXAMPLE
-.\Get-Appointment-Exchange.ps1 -RoomMailbox "room@example.com"
+.\Export-ExchangeRoomCalendarAppointments.ps1 -RoomMailbox "room@example.com"
 
 .EXAMPLE
-.\Get-Appointment-Exchange.ps1 `
+.\Export-ExchangeRoomCalendarAppointments.ps1 `
     -RoomMailbox "room@example.com" `
     -StartDate "2026-12-14" `
     -CsvPath "C:\Temp\RoomCalendar.csv" `
