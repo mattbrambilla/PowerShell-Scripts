@@ -9,3 +9,4 @@ Requires [ExchangeOnlineManagement](https://www.powershellgallery.com/packages/E
 | `New-GlobalAddressList.ps1` | Create a global address list (GAL) filtered by company. |
 | `Get-TeamsRoomAutoReleaseStatus.ps1` | List room mailboxes and their calendar auto-release status; includes sample enable/disable commands. |
 | `Get-EmptySharedMailboxes.ps1` | Find shared mailboxes with no Full Access delegates besides `NT AUTHORITY\SELF`. |
+| `Export-ExchangeRoomCalendarAppointments.ps1` | Export one week of room mailbox calendar appointments to CSV using Microsoft Graph. |
